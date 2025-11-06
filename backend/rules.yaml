@@ -1,0 +1,32 @@
+slang_map:
+  u: you
+  ur: your
+  pls: please
+  plss: please
+  plz: please
+  k: okay
+  ok: okay
+  r: are
+  m: I'm
+  ya: ya
+  yaa: ya
+  thx: thanks
+  thanx: thanks
+  tnq: thanks
+  frnd: friend
+  bcuz: because
+  coz: because
+  cuz: because
+
+hinglish_variants:
+  nahi: [nahee, nehi, nhi, nai, naahi]
+  hai: [hain, hey]
+  yaar: [yrr, yar, yaarrr]
+  kya: [kyaaa, ky]
+  acha: [achaa, achaaa, achha, accha]
+  han: [haan, ha, haanji]
+
+normalization:
+  max_repeat: 2
+  lowercase: true
+  spell_correct_english: true
